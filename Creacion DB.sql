@@ -1,0 +1,2 @@
+CREATE DATABASE Farmaceutica
+COLLATE Latin1_General_CI_AI;
